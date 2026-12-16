@@ -1,3 +1,4 @@
 python -m venv venv
+pip install Flask
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
  venv\Scripts\activate
