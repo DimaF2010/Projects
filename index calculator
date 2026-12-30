@@ -1,0 +1,20 @@
+<form method="post">
+    <table border="1">
+
+        <tr>
+            <td colspan="3"><h2>Калькулятор опыта</h2></td>
+        </tr>
+
+        <tr>
+            <td>новый уровень</td>
+            <td><input type="number" name="level" required></td>
+            <td><input type="submit"></td>
+        </tr>
+
+        <tr>
+            <td>результат</td>
+            <td colspan="2"><i>{{result}}</i></td>
+        </tr>
+        
+    </table>
+</form>
